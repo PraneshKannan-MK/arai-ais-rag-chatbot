@@ -1,0 +1,457 @@
+[
+  {
+    "question": "What are the test conditions for the Type of test apparatus mentioned in AIS-001?",
+    "answer": "The test conditions for the Type of test apparatus include continuous radiation, use of a Sunshine carbon arc system Weather ability tester / UV lamp / Xenon lamp.",
+    "difficulty": "medium",
+    "type": "reasoning",
+    "ais_code": "AIS-001",
+    "relevant_clause": "Type of test apparatus",
+    "source_chunk": "[TABLE from AIS-001, page 38]\n\n| Type of test | Test conditions |\n| --- | --- |\n| Type of test apparatus | Sunshine carbon arc system Weather ability tester / UV lamp / Xenon lamp |\n| Operating condit..."
+  },
+  {
+    "question": "What precautions should be taken when adjusting the temperature in the test tank mentioned in AIS-001?",
+    "answer": "When adjusting the temperature in the test tank, care shall be taken so that the test parts in the tank are not directly exposed to the open air of 150C or lower. An apparatus shall also be appended for warding off the influences of excessive heat generated in electric discharge and the harmful gases like Ozone.",
+    "difficulty": "hard",
+    "type": "multi-hop",
+    "ais_code": "AIS-001",
+    "relevant_clause": "Conditions in test tank",
+    "source_chunk": "[TABLE from AIS-001, page 38]\n\n| Type of test | Test conditions |\n| --- | --- |\n| Type of test apparatus | Sunshine carbon arc system Weather ability tester / UV lamp / Xenon lamp |\n| Operating condit..."
+  },
+  {
+    "question": "Which tests are required to be conducted for the change in Radius of curvature and reflecting surface?",
+    "answer": "The reflectivity test and distortion factor test are required to be conducted for the change in Radius of curvature and reflecting surface.",
+    "difficulty": "medium",
+    "type": "reasoning",
+    "ais_code": "AIS-001",
+    "relevant_clause": "Radii of curvature, reflectivity test and distortion factor test to be conducted.",
+    "source_chunk": "3. Change in Radius of curvature Radius of curvature, reflectivity test and\nof reflecting surface. distortion factor test to be conducted...."
+  },
+  {
+    "question": "What are the three tests that need to be carried out for a change in Radius of curvature and reflecting surface?",
+    "answer": "The three tests that need to be carried out for a change in Radius of curvature and reflecting surface are reflectivity test, distortion factor test, and radii of curvature measurement.",
+    "difficulty": "hard",
+    "type": "multi-hop",
+    "ais_code": "AIS-001",
+    "relevant_clause": "Radii of curvature, reflectivity test and distortion factor test to be conducted.",
+    "source_chunk": "3. Change in Radius of curvature Radius of curvature, reflectivity test and\nof reflecting surface. distortion factor test to be conducted...."
+  },
+  {
+    "question": "What is the temperature range for the test site as per AIS 001 / 2001?",
+    "answer": "The temperature range for the test site as per AIS 001 / 2001 is 20 +15 C.",
+    "difficulty": "medium",
+    "type": "reasoning",
+    "ais_code": "AIS-001",
+    "relevant_clause": "ANNEX 5, WEATHER RESISTANCE TEST, 1",
+    "source_chunk": "AIS 001 / 2001\nANNEX 5\nWEATHER RESISTANCE TEST\n1 The test site shall be generally be placed under temperature condition\n0\nof 20 +15 C.\n2 Test Method..."
+  },
+  {
+    "question": "What is the minimum temperature for the test site as per AIS 001 / 2001?",
+    "answer": "The minimum temperature for the test site as per AIS 001 / 2001 is 20 C.",
+    "difficulty": "easy",
+    "type": "factual",
+    "ais_code": "AIS-001",
+    "relevant_clause": "ANNEX 5, WEATHER RESISTANCE TEST, 1",
+    "source_chunk": "AIS 001 / 2001\nANNEX 5\nWEATHER RESISTANCE TEST\n1 The test site shall be generally be placed under temperature condition\n0\nof 20 +15 C.\n2 Test Method..."
+  },
+  {
+    "question": "What are the requirements for the rigidity of a fixture in AIS-006?",
+    "answer": "The fixture's structure must be rigid enough to neither attenuate nor amplify input vibration signals to the component.",
+    "difficulty": "medium",
+    "type": "reasoning",
+    "ais_code": "AIS-006",
+    "relevant_clause": "1.1.3",
+    "source_chunk": "1.1.3 The structure of the fixture shall be rigid enough so that it neither\nattenuates nor amplifies the input vibration signals to the component. Also\nthe method of securing the bumper to the rigid t..."
+  },
+  {
+    "question": "What method should be used to secure a bumper to the rigid test bench in AIS-006?",
+    "answer": "The method of securing the bumper to the rigid test bench shall be representative of the vehicle fitment.",
+    "difficulty": "easy",
+    "type": "factual",
+    "ais_code": "AIS-006",
+    "relevant_clause": "1.1.3",
+    "source_chunk": "1.1.3 The structure of the fixture shall be rigid enough so that it neither\nattenuates nor amplifies the input vibration signals to the component. Also\nthe method of securing the bumper to the rigid t..."
+  },
+  {
+    "question": "Which standard deals with the specifications for rear-view mirrors in automotive vehicles?",
+    "answer": "IS 14210:1994",
+    "difficulty": "medium",
+    "type": "multi-hop",
+    "ais_code": "AIS-001",
+    "relevant_clause": "The standard for rear-view mirrors in automotive vehicles is given as IS 14210:1994.",
+    "source_chunk": "5. IS 14210:1994 Automotive Vehicles- Rear-View Mirrors- Specifications\nThe Committee responsible for preparation of this standard is given in Annex. 6...."
+  },
+  {
+    "question": "What is the name of the committee responsible for preparing the standard related to rear-view mirrors in automotive vehicles?",
+    "answer": "The name of the committee responsible for preparing the standard related to rear-view mirrors in automotive vehicles is not mentioned in the passage.",
+    "difficulty": "hard",
+    "type": "factual",
+    "ais_code": "AIS-001",
+    "relevant_clause": "The name of the committee responsible for preparing the standard related to rear-view mirrors in automotive vehicles is not mentioned in the passage.",
+    "source_chunk": "5. IS 14210:1994 Automotive Vehicles- Rear-View Mirrors- Specifications\nThe Committee responsible for preparation of this standard is given in Annex. 6...."
+  },
+  {
+    "question": "Which standard contains provisions for approval of devices for indirect vision intended for use on M, N category and L category bodywork vehicles?",
+    "answer": "AIS-001 (Part 1)",
+    "difficulty": "medium",
+    "type": "multi-hop",
+    "ais_code": "AIS-001",
+    "relevant_clause": "The following standard contain provisions, which through reference in this text constitute provision of the standard.",
+    "source_chunk": "0.5 The following standard contain provisions, which through reference in this\ntext constitute provision of the standard.\nAIS-001 (Part 1) Automotive Vehicles - Approval of devices for\n(Rev.1):2011 in..."
+  },
+  {
+    "question": "Which standard outlines the approval process for rear view mirrors intended for use on L category vehicles without bodywork partly or wholly encloses the driver?",
+    "answer": "AIS-002 (Part 2)",
+    "difficulty": "easy",
+    "type": "factual",
+    "ais_code": "AIS-001",
+    "relevant_clause": "Automotic Vehicles \u2013 Approval of Rear View Mirrors intended for use on L category vehicles without bodywork partly or wholly encloses the driver \u2013 Installation requirements",
+    "source_chunk": "0.5 The following standard contain provisions, which through reference in this\ntext constitute provision of the standard.\nAIS-001 (Part 1) Automotive Vehicles - Approval of devices for\n(Rev.1):2011 in..."
+  },
+  {
+    "question": "Which AIS document and part number is related to the Performance Requirements for Direction Indicators for Motor Vehicles produced in 2011?",
+    "answer": "AIS-012, P art 5 (Rev. 1)",
+    "difficulty": "medium",
+    "type": "multi-hop",
+    "ais_code": "AIS-000",
+    "relevant_clause": "P art 5",
+    "source_chunk": "34. AIS-012 (P art 5) (Rev. 1): Performance Requirements for Direction Indicators for Motor\n2011 Vehicles..."
+  },
+  {
+    "question": "What is the name of the AIS document that sets the performance requirements for direction indicators for motor vehicles produced in 2011?",
+    "answer": "AIS-012",
+    "difficulty": "easy",
+    "type": "factual",
+    "ais_code": "AIS-000",
+    "relevant_clause": "",
+    "source_chunk": "34. AIS-012 (P art 5) (Rev. 1): Performance Requirements for Direction Indicators for Motor\n2011 Vehicles..."
+  },
+  {
+    "question": "Which AIS document and its amendment number require compliance with the 'Requirements of Temporary Cabin for Drive-Away-Chassis Configuration / Vehicles'?",
+    "answer": "AIS-070 Amd. No. 1",
+    "difficulty": "medium",
+    "type": "multi-hop",
+    "ais_code": "AIS-000",
+    "relevant_clause": "Requirements of Temporary Cabin for Drive-Away-Chassis Configuration / Vehicles",
+    "source_chunk": "[TABLE from AIS-000, page 10]\n\n| Sr. No. | AIS No. and its Amendment/s | Title |\n| --- | --- | --- |\n| 120. | AIS-070 Amd. No. 1 | Requirements of Temporary Cabin for Drive-Away-Chassis Configuration ..."
+  },
+  {
+    "question": "Which AIS document and its amendment number outline the 'Identification of Controls - Tell-Tales and Indicators' for automotive vehicles?",
+    "answer": "AIS-071 (Part 1) Amd. Nos. 1 to 3",
+    "difficulty": "easy",
+    "type": "factual",
+    "ais_code": "AIS-000",
+    "relevant_clause": "Automotic Vehicles - Identification of Controls Tell-Tales and Indicators",
+    "source_chunk": "[TABLE from AIS-000, page 10]\n\n| Sr. No. | AIS No. and its Amendment/s | Title |\n| --- | --- | --- |\n| 120. | AIS-070 Amd. No. 1 | Requirements of Temporary Cabin for Drive-Away-Chassis Configuration ..."
+  },
+  {
+    "question": "What type of lamp is described in the passage, and what is its operating temperature?",
+    "answer": "The lamp described in the passage is a gas-filled tungsten filament lamp. Its operating temperature is 2855.8 K.",
+    "difficulty": "medium",
+    "type": "reasoning",
+    "ais_code": "AIS-001",
+    "relevant_clause": "(1)",
+    "source_chunk": "10.1.2 CIE standard source A - Gas-filled tungsten filament lamp operating\nat a correlated colour temperature of T = 2855.8 K.\n68\n(1)..."
+  },
+  {
+    "question": "What is the correlated colour temperature (CCT) of the standard source A described in the passage?",
+    "answer": "The correlated colour temperature (CCT) of the standard source A described in the passage is 2855.8 K.",
+    "difficulty": "easy",
+    "type": "factual",
+    "ais_code": "AIS-001",
+    "relevant_clause": "(1)",
+    "source_chunk": "10.1.2 CIE standard source A - Gas-filled tungsten filament lamp operating\nat a correlated colour temperature of T = 2855.8 K.\n68\n(1)..."
+  },
+  {
+    "question": "What is the role of the Convener in preparing a draft corrigendum?",
+    "answer": "The Convener prepares the draft corrigendum and forwards it to the Secretariat.",
+    "difficulty": "medium",
+    "type": "reasoning",
+    "ais_code": "AIS-000",
+    "relevant_clause": "The Convener shall prepare the draft corrigendum, along with check list etc. and forward to Secretariat.",
+    "source_chunk": "4.2.1 The Convener shall prepare the draft corrigendum, along with check list\netc. and forward to Secretariat...."
+  },
+  {
+    "question": "What document does the Convener prepare when corrections are required in an AIS document?",
+    "answer": "The Convener prepares a draft corrigendum when corrections are required in an AIS document.",
+    "difficulty": "easy",
+    "type": "factual",
+    "ais_code": "AIS-000",
+    "relevant_clause": "The Convener shall prepare the draft corrigendum, along with check list etc. and forward to Secretariat.",
+    "source_chunk": "4.2.1 The Convener shall prepare the draft corrigendum, along with check list\netc. and forward to Secretariat...."
+  },
+  {
+    "question": "Which AIS document and part number is related to the performance requirements for cornering lamps for motor vehicles produced in 2011?",
+    "answer": "AIS-012, Part 3 (Rev. 1)",
+    "difficulty": "medium",
+    "type": "multi-hop",
+    "ais_code": "AIS-000",
+    "relevant_clause": "Performance Requirements for Cornering Lamps",
+    "source_chunk": "32. AIS-012 (P art 3) (Rev. 1): Performance Requirements for Cornering Lamps for Motor\n2011 Vehicles..."
+  },
+  {
+    "question": "What is the name of the AIS document that sets the performance requirements for cornering lamps on motor vehicles produced in 2011?",
+    "answer": "AIS-012",
+    "difficulty": "easy",
+    "type": "factual",
+    "ais_code": "AIS-000",
+    "relevant_clause": "Performance Requirements for Cornering Lamps",
+    "source_chunk": "32. AIS-012 (P art 3) (Rev. 1): Performance Requirements for Cornering Lamps for Motor\n2011 Vehicles..."
+  },
+  {
+    "question": "Which AIS document and specific page contain the procedure for Type Approval and Establishing Conformity of Production for Safety Critical Components?",
+    "answer": "AIS-001, page 3.",
+    "difficulty": "medium",
+    "type": "multi-hop",
+    "ais_code": "AIS-001",
+    "relevant_clause": "Procedure for Type Approval and Establishing Conformity of Production for Safety Critical Components.",
+    "source_chunk": "[TABLE from AIS-001, page 3]\n\n| AIS-037 | Procedure for Type Approval and Establishing Conformity of Production for Safety Critical Components. |\n| --- | --- |\n| AIS-053 | Automotive Vehicles \u2013 Types ..."
+  },
+  {
+    "question": "Which AIS document and specific term contain the definition of a safety critical component?",
+    "answer": "AIS-001, term 'Safety Critical Component'.",
+    "difficulty": "easy",
+    "type": "factual",
+    "ais_code": "AIS-001",
+    "relevant_clause": "Terminology related to automotive vehicles.",
+    "source_chunk": "[TABLE from AIS-001, page 3]\n\n| AIS-037 | Procedure for Type Approval and Establishing Conformity of Production for Safety Critical Components. |\n| --- | --- |\n| AIS-053 | Automotive Vehicles \u2013 Types ..."
+  },
+  {
+    "question": "Which AIS document and its title is related to the Type Approval for Hybrid Electric Vehicles of M and N Category with GVW > 3500 kg?",
+    "answer": "AIS-102 (P art 2) CMVR Type Approval for Hybrid Electric Vehicles of M and N Category with GVW > 3500 kg",
+    "difficulty": "medium",
+    "type": "reasoning",
+    "ais_code": "AIS-000",
+    "relevant_clause": "Type Approval for Hybrid Electric Vehicles of M and N Category with GVW > 3500 kg",
+    "source_chunk": "Sr. AIS No. and its Title\nNo. Amendment/s\n164. AIS-102 (P art 1) CMVR Type Approval for Hybrid Electric Vehicles\nAmd. Nos. 1 to 3\n165. AIS-102 (P art 2) CMVR Type Approval for Hybrid Electric Vehicles..."
+  },
+  {
+    "question": "Which AIS document and its amendment number is related to the Type Approval for Spray-Suppression Systems for Two Wheeled Motor Vehicles?",
+    "answer": "AIS-103 Automotive Vehicles - Spray-Suppression Systems for Two Wheeled Motor Vehicles, Amd. No. 1",
+    "difficulty": "easy",
+    "type": "factual",
+    "ais_code": "AIS-000",
+    "relevant_clause": "Spray-Suppression Systems for Two Wheeled Motor Vehicles",
+    "source_chunk": "Sr. AIS No. and its Title\nNo. Amendment/s\n164. AIS-102 (P art 1) CMVR Type Approval for Hybrid Electric Vehicles\nAmd. Nos. 1 to 3\n165. AIS-102 (P art 2) CMVR Type Approval for Hybrid Electric Vehicles..."
+  },
+  {
+    "question": "Which modifications related to bumper mounting require intimation to the certifying agency according to AIS-006?",
+    "answer": "Any modification pertaining to the information declared in accordance with paragraph 2.0 of Annexure I related to bumper mounting.",
+    "difficulty": "medium",
+    "type": "reasoning",
+    "ais_code": "AIS-006",
+    "relevant_clause": "Every modification pertaining to the information declared in accordance with paragraph 2.0 of Annexure I related to bumper mounting shall be intimated by the manufacturer to the certifying agency.",
+    "source_chunk": "6.1 Every modification pertaining to the information declared in accordance\nwith paragraph 2.0 of Annexure I related to bumper mounting shall be\nintimated by the manufacturer to the certifying agency...."
+  },
+  {
+    "question": "What is the requirement for a manufacturer to inform the certifying agency about modifications related to bumper mounting according to AIS-006?",
+    "answer": "The manufacturer must intimate any modification pertaining to the information declared in accordance with paragraph 2.0 of Annexure I related to bumper mounting to the certifying agency.",
+    "difficulty": "easy",
+    "type": "factual",
+    "ais_code": "AIS-006",
+    "relevant_clause": "Every modification pertaining to the information declared in accordance with paragraph 2.0 of Annexure I related to bumper mounting shall be intimated by the manufacturer to the certifying agency.",
+    "source_chunk": "6.1 Every modification pertaining to the information declared in accordance\nwith paragraph 2.0 of Annexure I related to bumper mounting shall be\nintimated by the manufacturer to the certifying agency...."
+  },
+  {
+    "question": "Which AIS documents are related to Ethanol Blend Motor Gasoline (EBMG) Vehicles and Quiet Road Transport Vehicles (QRTV)?",
+    "answer": "AIS-000, AIS-173, and AIS-174 are the relevant AIS documents.",
+    "difficulty": "medium",
+    "type": "multi-hop",
+    "ais_code": "AIS-000",
+    "relevant_clause": [
+      "243.",
+      "244."
+    ],
+    "source_chunk": "& Ethanol Blend Motor Gasoline (EBMG) Vehicles (for Blends\nAmd. No. 1 above 20%)\n243. AIS-173 Requirements for Approval of Quiet Road Transport Vehicles\n(QRTV) with regard to their reduced audibility\n..."
+  },
+  {
+    "question": "What are the specific requirements for Electric Power Train Construction as per AIS-174?",
+    "answer": "As per AIS-174, the specific requirements for Electric Power Train Construction include Equipment Vehicle(s) and Amendment Nos. 1 and 2.",
+    "difficulty": "hard",
+    "type": "table-based",
+    "ais_code": "AIS-000",
+    "relevant_clause": [
+      "Amd.No.1 and 2"
+    ],
+    "source_chunk": "& Ethanol Blend Motor Gasoline (EBMG) Vehicles (for Blends\nAmd. No. 1 above 20%)\n243. AIS-173 Requirements for Approval of Quiet Road Transport Vehicles\n(QRTV) with regard to their reduced audibility\n..."
+  },
+  {
+    "question": "Which amendment to ECE R 81 is related to the approval of seats and rear-view mirrors for two-wheeled power-driven vehicles?",
+    "answer": "The amendment 1 (Supplement 2) to the 00 series of amendments, which entered into force on 18 June 2007.",
+    "difficulty": "medium",
+    "type": "reasoning",
+    "ais_code": "AIS-001",
+    "relevant_clause": "Uniform Provisions Concerning the Approval of Seats of Rear-view Mirrors",
+    "source_chunk": "[TABLE from AIS-001, page 2]\n\n| ECE R 81 amendment 1 (Supplement 2 to the 00 series of amendments - date of entry into force: 18 June 2007) | Uniform Provisions Concerning the Approval of Seats of Rea..."
+  },
+  {
+    "question": "What is the date of entry into force for the amendment related to the approval of seats and rear-view mirrors for two-wheeled power-driven vehicles according to ECE R 81?",
+    "answer": "The amendment 1 (Supplement 2) to the 00 series of amendments entered into force on 18 June 2007.",
+    "difficulty": "easy",
+    "type": "factual",
+    "ais_code": "AIS-001",
+    "relevant_clause": "Uniform Provisions Concerning the Approval of Seats of Rear-view Mirrors",
+    "source_chunk": "[TABLE from AIS-001, page 2]\n\n| ECE R 81 amendment 1 (Supplement 2 to the 00 series of amendments - date of entry into force: 18 June 2007) | Uniform Provisions Concerning the Approval of Seats of Rea..."
+  },
+  {
+    "question": "Which AIS document and recommendation number pertain to the requirements for the combination of an Agricultural Tractor and a trailer as per Amendment Nos. 1 to 3?",
+    "answer": "AIS-043, Recommendation 89.",
+    "difficulty": "medium",
+    "type": "multi-hop",
+    "ais_code": "AIS-000",
+    "relevant_clause": "Recommendation 89",
+    "source_chunk": "89. AIS-043 Recommendation of Braking System and Performance\nRequirements for the combination of Agricultural Tractor and\nAmd. Nos. 1 to 3\nTrailer..."
+  },
+  {
+    "question": "What are the Amendment Nos. for the trailer specifications as per AIS-043 Recommendation of Braking System and Performance?",
+    "answer": "AIS-043, Amendment Nos. 1 to 3.",
+    "difficulty": "easy",
+    "type": "factual",
+    "ais_code": "AIS-000",
+    "relevant_clause": "Amendment Nos. 1 to 3",
+    "source_chunk": "89. AIS-043 Recommendation of Braking System and Performance\nRequirements for the combination of Agricultural Tractor and\nAmd. Nos. 1 to 3\nTrailer..."
+  },
+  {
+    "question": "What is the minimum rate of sprayed test solution per hour for tests taking less than 16 hours?",
+    "answer": "The minimum rate of sprayed test solution per hour for tests taking less than 16 hours is 0.75 ml.",
+    "difficulty": "medium",
+    "type": "reasoning",
+    "ais_code": "AIS-001",
+    "relevant_clause": "For tests taking less than 16 hours, the minimum period for determining the average shall be 8 hours. The quantity of test solution sprayed per unit time in the spray cabinet shall be adjusted so that the average rate of sprayed test solution collected in each collector vessel provided in the cabinet is 1.5 ml/hour.",
+    "source_chunk": "6.2 Quantity and distribution of spray\nThe quantity of test solution, as specified in sub-clauses 4.1, to be\nsprayed per unit of time in the spray cabinet shall be adjusted so that\nthe average rate of..."
+  },
+  {
+    "question": "Given a predetermined, constant pressure and a constant head, how can the test solution spraying rate be set using a metering and control device?",
+    "answer": "The test solution spraying rate can be set using a metering and control device by solely means of adjusting the flow rate or volume of the test solution sprayed per unit time in the spray cabinet.",
+    "difficulty": "hard",
+    "type": "multi-hop",
+    "ais_code": "AIS-001",
+    "relevant_clause": "The nozzle described in sub-clause 3.2 is used, it has been proved expedient to set the test solution spraying rate by means of a metering and control device.",
+    "source_chunk": "6.2 Quantity and distribution of spray\nThe quantity of test solution, as specified in sub-clauses 4.1, to be\nsprayed per unit of time in the spray cabinet shall be adjusted so that\nthe average rate of..."
+  },
+  {
+    "question": "What test is required to be conducted if the maximum and minimum dimensions of a reflecting surface are type approved but the changed dimensions are outside these values?",
+    "answer": "Dimensional check to be conducted.",
+    "difficulty": "medium",
+    "type": "reasoning",
+    "ais_code": "AIS-001",
+    "relevant_clause": "If maximum and minimum dimensions are type approved and changed dimensions are within these values, no test is required, other wise dimensional check to be conducted.",
+    "source_chunk": "[TABLE from AIS-001, page 25]\n\n| SR. NO. | PARAMETER AND CHANGE | TEST TO BE CONDUCTED |\n| --- | --- | --- |\n| 1. | Dimensions of reflecting surfaces. | If maximum and minimum dimensions are type appr..."
+  },
+  {
+    "question": "Which tests are required to be conducted if the reflective coating of a surface is changed?",
+    "answer": "Reflectivity test, Reflective surface adhesion test, Salt spray test, Temperature resistance test are to be conducted.",
+    "difficulty": "hard",
+    "type": "multi-hop",
+    "ais_code": "AIS-001",
+    "relevant_clause": "Changes adversely affecting the performance against Moisture, Temperature and Weather resistance are to be conducted.",
+    "source_chunk": "[TABLE from AIS-001, page 25]\n\n| SR. NO. | PARAMETER AND CHANGE | TEST TO BE CONDUCTED |\n| --- | --- | --- |\n| 1. | Dimensions of reflecting surfaces. | If maximum and minimum dimensions are type appr..."
+  },
+  {
+    "question": "What is the title and AIS number for the document that outlines provisions ensuring uniform conditions for the implementation of interoperability and compatibility of on-board weighing equipment?",
+    "answer": "AIS-205, Title: Provisions ensuring uniform conditions for the implementation of interoperability and compatibility of on-board weighing equipment.",
+    "difficulty": "medium",
+    "type": "multi-hop",
+    "ais_code": "AIS-000",
+    "relevant_clause": "Sr. AIS No. 271, Title: Provisions for the issuance and use of Automotive Industry Standards (AIS).",
+    "source_chunk": "Sr. AIS No. and its Title\nNo. Amendment/s\n271. AIS-205 Provisions ensuring uniform conditions for the implementation of\ninteroperability and compatibility of on-board weighing equipment\n272. AIS-206 S..."
+  },
+  {
+    "question": "What is the title and AIS number for the document that outlines safety and procedural requirements for type approval of hydrogen powered vehicles using compressed gaseous hydrogen?",
+    "answer": "AIS-206, Title: Safety and Procedural Requirements for Type Approval of Hydrogen Powered Vehicles (Compressed Gaseous Hydrogen).",
+    "difficulty": "hard",
+    "type": "table-based",
+    "ais_code": "AIS-000",
+    "relevant_clause": "Sr. AIS No. 272, Title: Provisions for the issuance and use of Automotive Industry Standards (AIS).",
+    "source_chunk": "Sr. AIS No. and its Title\nNo. Amendment/s\n271. AIS-205 Provisions ensuring uniform conditions for the implementation of\ninteroperability and compatibility of on-board weighing equipment\n272. AIS-206 S..."
+  },
+  {
+    "question": "Which AIS document and its revision contain the Installation Requirements for Lighting and Light-Signalling?",
+    "answer": "AIS-030(Re v.1)/2012",
+    "difficulty": "medium",
+    "type": "multi-hop",
+    "ais_code": "AIS-000",
+    "relevant_clause": "Installation Requirements for Lighting and Light-Signalling",
+    "source_chunk": "68. AIS-030(Re v.1)/2012 Installation Requirements for Lighting and Light-Signalling\nAmd. No. 1 Devices for Agricultural Tractor...."
+  },
+  {
+    "question": "What is the title of the amendment to AIS-030 that covers devices for agricultural tractors?",
+    "answer": "Amd. No. 1",
+    "difficulty": "easy",
+    "type": "factual",
+    "ais_code": "AIS-000",
+    "relevant_clause": "Devices for Agricultural Tractor (Amd. No. 1)",
+    "source_chunk": "68. AIS-030(Re v.1)/2012 Installation Requirements for Lighting and Light-Signalling\nAmd. No. 1 Devices for Agricultural Tractor...."
+  },
+  {
+    "question": "What is the approval process for rear-view mirrors according to AIS-001?",
+    "answer": "The approval process for rear-view mirrors according to AIS-001 involves submitting samples that meet the requirements of paragraph 6 to 8. If approved, an approval number shall be granted as per AIS-037.",
+    "difficulty": "medium",
+    "type": "reasoning",
+    "ais_code": "AIS-001",
+    "relevant_clause": "5.2",
+    "source_chunk": "5. APPROVAL\n5.1. If the samples submitted for approval meet the requirements of\nparagraph 6 to 8 of this standard, approval of the pertinent type of\nrear-view mirror, shall be granted.\n5.2. Approval n..."
+  },
+  {
+    "question": "What is the approval number format for rear-view mirrors according to AIS-037?",
+    "answer": "The approval number format for rear-view mirrors according to AIS-037 is not specified in the given passage from AIS-001.",
+    "difficulty": "easy",
+    "type": "factual",
+    "ais_code": "AIS-001",
+    "relevant_clause": "5.2, ...",
+    "source_chunk": "5. APPROVAL\n5.1. If the samples submitted for approval meet the requirements of\nparagraph 6 to 8 of this standard, approval of the pertinent type of\nrear-view mirror, shall be granted.\n5.2. Approval n..."
+  },
+  {
+    "question": "When is it mandatory to obtain type approval as per the revision specified in AIS-000?",
+    "answer": "It is mandatory to obtain type approval as per the revision from the date of implementation as specified in Gazette of India notified by MoRTH amending the CMVR or its related notification for implementing the revision.",
+    "difficulty": "medium",
+    "type": "reasoning",
+    "ais_code": "AIS-000",
+    "relevant_clause": "5.2.3 Revision",
+    "source_chunk": "5.2.3 Revision: Type approval as per the revision shall be mandatory from\nthe date of implementation as specified in Gazette of India notified by\nMoRTH amending the CMVR or its related notification fo..."
+  },
+  {
+    "question": "What is the option available for applicants who have made applications before the date of implementation and not completed?",
+    "answer": "The applicability of the corrigendum or amendment is at the option of the applicant.",
+    "difficulty": "easy",
+    "type": "factual",
+    "ais_code": "AIS-000",
+    "relevant_clause": "Note",
+    "source_chunk": "5.2.3 Revision: Type approval as per the revision shall be mandatory from\nthe date of implementation as specified in Gazette of India notified by\nMoRTH amending the CMVR or its related notification fo..."
+  },
+  {
+    "question": "What is the role of the Secretariat when an AIS is revised?",
+    "answer": "The Secretariat shall submit the proposed draft notification for amending CMVR or related notifications issued under CMVR for implementation of the revision.",
+    "difficulty": "medium",
+    "type": "reasoning",
+    "ais_code": "AIS-000",
+    "relevant_clause": "4.5.5",
+    "source_chunk": "4.5.5 In the case of revision of an AIS, the Secretariat shall also submit the\nproposed draft notification for amending CMVR or related notifications\nissued under CMVR for implementation of the revisi..."
+  },
+  {
+    "question": "What action must the Secretariat take when an AIS is revised?",
+    "answer": "The Secretariat shall submit the proposed draft notification for amending CMVR or related notifications issued under CMVR for implementation of the revision.",
+    "difficulty": "easy",
+    "type": "factual",
+    "ais_code": "AIS-000",
+    "relevant_clause": "4.5.5",
+    "source_chunk": "4.5.5 In the case of revision of an AIS, the Secretariat shall also submit the\nproposed draft notification for amending CMVR or related notifications\nissued under CMVR for implementation of the revisi..."
+  },
+  {
+    "question": "Which AIS document and its amendments are related to the arrangement of foot controls for automotive vehicles?",
+    "answer": "[AIS-035, Amd. Nos. 1 and 2]",
+    "difficulty": "medium",
+    "type": "multi-hop",
+    "ais_code": "AIS-000",
+    "relevant_clause": "Sr. No. 76",
+    "source_chunk": "[TABLE from AIS-000, page 7]\n\n| Sr. No. | AIS No. and its Amendment/s | Title |\n| --- | --- | --- |\n| 76. | AIS-035 Amd. Nos. 1 and 2 | Automotive Vehicles- The Arrangement of Foot Controls of Vehicle..."
+  },
+  {
+    "question": "Which AIS document and its revision are related to the requirements for construction and functional safety of battery operated vehicles?",
+    "answer": "[AIS-038, Rev.1]",
+    "difficulty": "hard",
+    "type": "table-based",
+    "ais_code": "AIS-000",
+    "relevant_clause": "Sr. No. 81",
+    "source_chunk": "[TABLE from AIS-000, page 7]\n\n| Sr. No. | AIS No. and its Amendment/s | Title |\n| --- | --- | --- |\n| 76. | AIS-035 Amd. Nos. 1 and 2 | Automotive Vehicles- The Arrangement of Foot Controls of Vehicle..."
+  }
+]

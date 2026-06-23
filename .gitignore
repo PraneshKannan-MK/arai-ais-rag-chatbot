@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Environment variables — NEVER push API keys
+.env
+
+# Model files — too large for GitHub (use Git LFS or download separately)
+models/
+*.gguf
+*.bin
+*.safetensors
+
+# Vector store — rebuilt from PDFs, no need to push
+data/vectorstore/
+data/long_term_memory/
+
+# PDF documents — proprietary ARAI documents
+data/pdfs/
+
+# Outputs — generated during evaluation
+outputs/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Pytest
+.pytest_cache/
+htmlcov/
+.coverage
+
+# MyPy
+.mypy_cache/
+
+# HuggingFace cache
+.cache/
