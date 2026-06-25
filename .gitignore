@@ -31,7 +31,6 @@ data/long_term_memory/
 data/pdfs/
 
 # Outputs — generated during evaluation
-outputs/
 
 # Logs
 *.log
